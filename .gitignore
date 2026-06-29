@@ -1,0 +1,9 @@
+# Artefatos de compilação
+out/
+*.class
+
+# Banco de dados gerado em tempo de execução
+oficina.db
+
+# Pacote de entrega (gerado)
+oficina_entrega.zip
